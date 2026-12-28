@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="VerseGap for iPhone. Get help with practice, Screen Time and app lock. Read our privacy policy and manage your data.">
+<title>VerseGap · Support &amp; Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper:#fffcf5; --ink:#16243e; --text:#29374a; --sub:#526077;
+    --link:#174f7c; --line:#d8d6cb; --accent:#916022; --tint:#f8efdc;
+    --night:#101e39; --moon:#ffe097;
+    --serif: Georgia, "Iowan Old Style", "AppleMyungjo", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root {
+      --paper:#0e182d; --ink:#fff6e4; --text:#e1e5ef; --sub:#b8c5dc;
+      --link:#acd7ff; --line:#354561; --accent:#f4cf8b; --tint:#202e47;
+      --night:#101e39;
+    }
+  }
+  * { box-sizing:border-box }
+  body {
+    margin:0; color:var(--text); background:var(--paper); overflow-wrap:anywhere;
+    font: 106%/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  :lang(ko) { word-break:keep-all }
+  :lang(ja) { line-break:strict }
+  :focus-visible { outline:.2rem solid currentColor; outline-offset:.22rem }
+  a { color:var(--link); text-underline-offset:.21em; text-decoration-thickness:.07em }
+  a:hover { text-decoration-thickness:.14em }
+  a:active { opacity:.8 }
+  b, h2, h3 { color:var(--ink) }
+  h1, h2, h3, p { margin:0 }
+  h1, h2, h3 { line-height:1.32; text-wrap:balance }
+  h1, h2 { font-family:var(--serif) }
+  h1 { font-size:1.85rem; font-weight:500; letter-spacing:-.04em }
+  h2 { font-size:clamp(1.9rem, 5vw, 2.8rem); font-weight:600; letter-spacing:-.022em; margin:.7rem 0 1rem }
+  h2:lang(ko), h2:lang(ja) { font-size:clamp(1.7rem, 5vw, 2.35rem); letter-spacing:0 }
+  h3 { font-size:1.16rem; font-weight:690; margin:1.85rem 0 .6rem }
+  p + p { margin-top:.9rem }
+  main, .mast { max-width:45rem; margin:auto; padding-inline:clamp(1.1rem, 4.4vw, 2.2rem) }
+  header { color:#fff7df; background:var(--night); border-bottom:2px solid #d2a55e }
+  .mast, .tools { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem 1rem }
+  .mast { padding-block:1rem }
+  .mast svg { width:2.8rem; height:2.8rem; color:var(--moon) }
+  .version { color:#e4ecfc; margin-left:auto; font-size:.85rem }
+  article { padding-bottom:3.5rem }
+  section { padding-top:1.15rem }
+  .policy { border-top:1px solid var(--line); margin-top:2.6rem }
+  .tools { justify-content:space-between; font-size:.95rem; font-weight:580 }
+  .tools > a, .back { min-height:44px; display:inline-flex; align-items:center; padding-block:.45rem }
+  details { max-width:100% }
+  details[open] { width:100% }
+  summary { width:fit-content; max-width:100%; color:var(--link); padding-block:.5rem; min-height:44px; cursor:pointer }
+  summary svg { vertical-align:-.19em; margin-inline:.15rem .4rem; width:1.16em; height:1.16em }
+  summary:hover { text-decoration:underline; text-underline-offset:.2em }
+  nav { display:flex; flex-wrap:wrap; gap:.15rem 1.35rem; padding-block:.25rem .65rem; border-bottom:1px solid var(--line) }
+  nav a { display:inline-flex; align-items:center; min-height:44px; max-width:100%; padding-block:.4rem }
+  nav [aria-current] { color:var(--ink); font-weight:750; text-decoration:none }
+  .contact, time { display:block; color:var(--sub); font-size:.95rem; margin-bottom:1rem }
+  .contact a { display:inline-block; padding-block:.4rem; max-width:100%; font-weight:650; font-size:1.08rem }
+  .contact p { margin-top:.2rem }
+  aside { background:var(--tint); padding:1.2rem 1.25rem; border-inline-start:.24rem solid var(--accent); margin-top:1.6rem }
+  aside h3 { margin-top:0 }
+  .back { margin-top:1.3rem }
+  @supports selector(article:has(:target)) {
+    main:not(:has(:target)) article:not(:first-child),
+    main:has(:target) article:not(:target):not(:has(:target)) { display:none }
+  }
+  @media print {
+    .tools, .back { display:none }
+    body { font-size:10.5pt }
+    header, aside { background:none; color:var(--ink) }
+    h2, h3 { break-after:avoid }
+    aside, p { break-inside:avoid }
+    .policy { break-before:page }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 7v28M22 17h20" stroke-width="4"/>
+      <path d="M16 28a19 19 0 0 1 7-21M48 28a19 19 0 0 0-7-21M32 44Q20 35 6 37v15q15-2 26 6 11-8 26-6V37q-14-2-26 7v14"/>
+      <path d="M10 32q12-1 22 8 10-9 22-8M53 9v6m-3-3h6M8 18v6m-3-3h6"/>
+    </svg>
+    <h1>VerseGap</h1>
+    <span class="version">iPhone · iOS 17.4+</span>
+  </div>
+</header>
+<main>
+<article id="en" lang="en" aria-label="VerseGap Support">
+  <section id="support-en" aria-labelledby="support-title-en">
+    <span id="support"></span><div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>English</summary>
+        <nav aria-label="Language">
+          <a href="#support-en" lang="en" hreflang="en" aria-current="true">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-en">Privacy Policy</a>
+    </div>
+    <h2 id="support-title-en">VerseGap Support</h2>
+    <div class="contact">
+      <div>Help and privacy requests · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>When reporting an issue, include your iOS version and the steps you took. Leave out personal verses and backup files.</p>
+    </div>
+    <aside aria-labelledby="unlock-en">
+      <h3 id="unlock-en">I need to open a locked app now</h3>
+      <p>Open VerseGap and choose <b>Today → Open apps now → Skip today for free</b>. The apps stay open until the next reset. No ad or internet connection is needed. To remove the lock, choose <b>Settings → Turn off app lock</b>.</p>
+    </aside>
+    <h3>How does daily practice work?</h3>
+    <p>Fill in every blank in the same verse on seven different days. Reading alone and extra reviews on the same day don’t advance the count. Progress is separate for each translation. The day starts at the lock time, 6 a.m. by default.</p>
+    <h3>How do I set up app lock?</h3>
+    <p>In <b>Settings → App lock</b>, allow Screen Time, select 1–20 individual apps and set the daily start time. Leave essential apps unlocked. Completing the exercise releases your apps until the next reset.</p>
+    <h3>What if an ad won’t load?</h3>
+    <p>You can always practice or skip for free. One completed optional ad can protect an existing streak for one rest day or unlock the Starlit Chapel background for 24 hours. A rest day doesn’t count as practice. Rewards require confirmation from Google. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=en">Report an inappropriate ad</a>.</p>
+  </section>
+  <section class="policy" id="privacy-en" aria-labelledby="policy-title-en">
+    <span id="privacy"></span><div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>English</summary>
+        <nav aria-label="Language">
+          <a href="#privacy-en" lang="en" hreflang="en" aria-current="true">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-en">Back to support</a>
+    </div>
+    <h2 id="policy-title-en">Privacy Policy</h2>
+    <time datetime="2026-12-29">Effective December 29, 2026</time>
+    <p>Tae Wook Kim operates VerseGap. No account is required. We do not sell personal data. We require services that receive user data to provide protection at least equivalent to this policy.</p>
+    <h3>What stays on your iPhone</h3>
+    <p>To prepare exercises and show progress, VerseGap saves your own verses and references, selected verse and translation, practice dates, words to review, rest days and skips. It also stores preferences and the background reward’s expiry. Guided reading doesn’t use the microphone or record audio.</p>
+    <p>VerseGap does not send your verses, practice history or selected apps to the developer or to Google. It marks the practice journal, lock plan and widget text for exclusion from automatic backups. iOS may back up other preferences.</p>
+    <h3>Screen Time, notifications and widgets</h3>
+    <p>With your permission, VerseGap and its extensions share the selected apps’ opaque Screen Time tokens, schedule and last unlock time on the device to manage the lock. Turning the lock off clears the selection. If allowed, tapping the button on a blocked app can trigger a local notification. You can revoke Screen Time and notification permissions in iPhone Settings.</p>
+    <p>Widget text is hidden by default. If you enable <b>Settings → Show verse text on widgets</b>, others may see the reference and partially hidden verse, including text you entered, on the Home or Lock Screen. The prompt expires at the next reset. Turn this setting off to remove the shared text.</p>
+    <h3>Export, retention and deletion</h3>
+    <p>In <b>Settings → Export practice data</b>, you can save a readable JSON file with your personal verses and history. Your chosen storage provider may sync it. Importing replaces your verses and practice records and leaves the lock settings unchanged. Delete exported copies separately.</p>
+    <p>Records remain until replaced or deleted. In <b>Verses</b>, swipe left on a personal verse to delete it and its practice details. Daily activity remains. To remove all local app data, use <b>Delete App</b> on your iPhone. Offloading the app preserves data.</p>
+    <h3>Google consent and optional ads</h3>
+    <p>At launch, <a href="https://developers.google.com/admob/ios/privacy?hl=en">Google UMP</a> contacts Google to check privacy choices, even if you never watch an ad. It may process IP-based approximate location, performance data and interactions with consent forms. Choosing a reward may display a consent form. VerseGap starts Google Mobile Ads and requests an ad only after you choose a reward and UMP permits requests.</p>
+    <p>VerseGap requests <a href="https://support.google.com/admob/answer/7676680?hl=en">non-personalized ads</a>, disables the publisher first-party ID and does not request iOS tracking permission. <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=en">Google AdMob</a> and its ad partners may still process the IP address, approximate location inferred from it, available device identifiers, ad views, app and ad interactions, crashes, performance and other diagnostics. They use these for delivery, frequency limits, measurement, analytics, fraud prevention and service operation.</p>
+    <p>Where available, open <b>Settings → Ad privacy choices</b> to change or withdraw consent. You can skip optional ads entirely. Deleting VerseGap does not erase data already sent to Google. See <a href="https://policies.google.com/privacy?hl=en">Google’s Privacy Policy</a> and its <a href="https://policies.google.com/technologies/retention?hl=en">retention and deletion practices</a>.</p>
+    <h3>Email and this website</h3>
+    <p>We use your email address and message to respond and keep them as needed to resolve your request or meet legal obligations. To request access, correction or deletion, email <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a> with the date or subject of the original message.</p>
+    <p>This page uses no analytics or advertising scripts. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> logs and stores visitors’ IP addresses for security.</p>
+    <a class="back" href="#support-en">Back to support</a>
+  </section>
+</article>
+<article id="ko" lang="ko" aria-label="VerseGap 고객지원">
+  <section id="support-ko" aria-labelledby="support-title-ko">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>한국어</summary>
+        <nav aria-label="언어">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko" aria-current="true">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-ko">개인정보 처리방침</a>
+    </div>
+    <h2 id="support-title-ko">VerseGap 고객지원</h2>
+    <div class="contact">
+      <div>사용 문의 및 개인정보 요청 · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>문제가 발생한 순서와 iOS 버전을 알려 주세요. 직접 입력한 구절이나 백업 파일은 보내지 않으셔도 됩니다.</p>
+    </div>
+    <aside aria-labelledby="unlock-ko">
+      <h3 id="unlock-ko">잠긴 앱을 바로 열어야 해요</h3>
+      <p>VerseGap에서 <b>오늘 → 지금 잠금 풀기 → 오늘 무료로 건너뛰기</b>를 선택하세요. 광고나 인터넷 연결 없이 다음 잠금 시각까지 앱을 쓸 수 있어요. 잠금을 완전히 해제하려면 <b>설정 → 앱 잠금 끄기</b>를 누르세요.</p>
+    </aside>
+    <h3>연습 일수는 어떻게 계산하나요?</h3>
+    <p>서로 다른 7일 동안 같은 구절의 빈칸을 모두 채워 보세요. 따라 읽기만 하면 연습 일수에 포함되지 않아요. 같은 날에 여러 번 연습해도 하루로 세고, 판본별로 진도를 따로 저장해요. 하루의 기준은 설정한 잠금 시각이며 기본값은 오전 6시예요.</p>
+    <h3>앱 잠금은 어떻게 설정하나요?</h3>
+    <p><b>설정 → 앱 잠금</b>에서 스크린 타임을 허용하고 앱을 1~20개 개별 선택한 뒤 매일 잠글 시각을 정하세요. 급할 때 꼭 필요한 앱은 선택하지 마세요. 오늘 연습을 마치면 다음 잠금 시각까지 앱을 쓸 수 있어요.</p>
+    <h3>광고가 열리지 않아요</h3>
+    <p>언제든 무료로 연습하거나 건너뛸 수 있어요. 원할 때 광고 한 편을 끝까지 보면 쉬는 날 하루 동안 기존 연속 기록을 지키거나 ‘별빛 예배당’ 배경을 24시간 쓸 수 있어요. 쉬는 날은 연습 일수에 포함되지 않아요. Google이 보상을 확인해야 적용됩니다. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=ko">부적절한 광고 신고하기</a></p>
+  </section>
+  <section class="policy" id="privacy-ko" aria-labelledby="policy-title-ko">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>한국어</summary>
+        <nav aria-label="언어">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko" aria-current="true">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-ko">고객지원으로 돌아가기</a>
+    </div>
+    <h2 id="policy-title-ko">개인정보 처리방침</h2>
+    <time datetime="2026-12-29">2026년 12월 29일 시행</time>
+    <p>VerseGap의 운영자는 Tae Wook Kim입니다. 회원가입 없이 이용할 수 있으며 개인정보를 판매하지 않습니다. 이용자 정보를 제공받는 서비스에도 이 방침과 동등하거나 그 이상의 보호 수준을 요구합니다.</p>
+    <h3>iPhone에 저장하는 정보</h3>
+    <p>연습 문제를 만들고 진도를 보여 주기 위해 직접 입력한 구절과 장절, 선택한 구절과 판본, 연습 날짜, 복습할 단어, 쉬는 날과 건너뛴 날을 기기에 저장합니다. 앱 설정과 보상으로 받은 배경의 만료 시각도 저장합니다. 따라 읽기 기능은 마이크를 사용하거나 음성을 녹음하지 않습니다.</p>
+    <p>앱은 구절, 연습 기록, 잠금 대상으로 선택한 앱 정보를 개발자나 Google에 전송하지 않습니다. 연습 기록 파일, 잠금 설정 파일과 위젯 본문 파일은 자동 백업에서 제외하도록 지정합니다. 그 밖의 환경설정은 iOS에서 백업할 수 있습니다.</p>
+    <h3>스크린 타임, 알림과 위젯</h3>
+    <p>이용자가 동의하면 앱과 확장 기능이 잠금을 관리하기 위해 기기 안에서 스크린 타임이 발급한 앱 선택 토큰, 잠금 시각과 마지막 해제 시각을 공유합니다. 토큰에는 앱 이름이 표시되지 않습니다. 잠금을 끄면 선택 목록이 지워집니다. 알림을 허용한 경우 차단 화면의 버튼을 누르면 기기에서 알림을 보낼 수 있습니다. 스크린 타임과 알림 권한은 iPhone 설정에서 철회할 수 있습니다.</p>
+    <p>위젯은 기본적으로 본문을 숨깁니다. <b>설정 → 위젯에 말씀 본문 표시</b>를 켜면 직접 입력한 구절을 포함해 장절과 일부 단어가 가려진 본문이 홈 화면이나 잠금 화면에 표시되어 다른 사람에게 보일 수 있습니다. 문제 표시는 다음 기준 시각에 만료됩니다. 이 설정을 끄면 위젯에 공유한 본문을 삭제합니다.</p>
+    <h3>내보내기와 보관 및 삭제</h3>
+    <p><b>설정 → 연습 기록 내보내기</b>에서 개인 구절과 기록을 담은 JSON 파일을 저장할 수 있습니다. 파일을 열면 내용을 읽을 수 있으며 선택한 저장 서비스가 파일을 동기화할 수 있습니다. 가져오면 현재 구절과 기록이 바뀌고 잠금 설정은 유지됩니다. 내보낸 사본은 저장한 곳에서 별도로 삭제하세요.</p>
+    <p>기록은 교체하거나 삭제할 때까지 보관합니다. <b>말씀</b> 탭에서 직접 추가한 구절을 왼쪽으로 쓸어 삭제하면 해당 구절과 세부 연습 내역을 지웁니다. 날짜별 활동 기록은 남습니다. 기기 내 앱 데이터를 모두 지우려면 iPhone에서 <b>앱 삭제</b>를 선택하세요. ‘앱 정리하기’를 선택하면 데이터가 유지됩니다.</p>
+    <h3>Google 동의 관리 및 선택형 광고</h3>
+    <p>광고를 보지 않아도 앱을 시작할 때 <a href="https://developers.google.com/admob/ios/privacy?hl=ko">Google UMP</a>가 Google에 연결해 개인정보 동의 상태를 확인합니다. 이때 IP 주소로 추정한 대략적인 위치, 성능 정보, 동의 양식 이용 정보 등을 처리할 수 있습니다. 보상을 선택하면 필요한 경우 동의 화면이 표시됩니다. 이용자가 보상을 선택하고 UMP가 광고 요청을 허용할 때만 Google Mobile Ads를 시작해 광고를 요청합니다.</p>
+    <p>VerseGap은 <a href="https://support.google.com/admob/answer/7676680?hl=ko">비개인 맞춤 광고</a>를 요청하며 게시자 자체 ID를 비활성화하고 iOS 추적 권한을 요청하지 않습니다. <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=ko">Google AdMob</a>과 광고 파트너는 IP 주소와 이로 추정한 대략적인 위치, 사용 가능한 기기 식별자, 광고 노출과 앱·광고 이용 정보, 충돌 및 성능 등 진단 정보를 처리할 수 있습니다. 광고 제공, 노출 빈도 조절, 효과 측정, 분석, 부정행위 방지 및 서비스 운영에 사용합니다.</p>
+    <p><b>설정 → 광고 개인정보 설정</b>이 표시되는 지역에서는 이 메뉴에서 동의를 변경하거나 철회할 수 있습니다. 선택형 광고를 이용하지 않아도 됩니다. 앱을 삭제해도 Google에 이미 전송된 정보는 지워지지 않습니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/retention?hl=ko">정보 보관 및 삭제 기준</a>을 확인하세요.</p>
+    <h3>문의 메일 및 웹사이트</h3>
+    <p>문의에 답변하기 위해 이메일 주소와 문의 내용을 사용하며, 문의 처리와 법령상 의무 이행에 필요한 기간 동안 보관합니다. 열람, 정정 또는 삭제를 원하시면 원래 문의한 날짜나 메일 제목을 적어 <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>으로 요청해 주세요.</p>
+    <p>이 페이지에는 분석이나 광고용 스크립트가 없습니다. 페이지를 제공하는 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>는 보안을 위해 방문자의 IP 주소를 기록하고 보관합니다.</p>
+    <a class="back" href="#support-ko">고객지원으로 돌아가기</a>
+  </section>
+</article>
+<article id="ja" lang="ja" aria-label="VerseGap サポート">
+  <section id="support-ja" aria-labelledby="support-title-ja">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>日本語</summary>
+        <nav aria-label="言語">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-ja">プライバシーポリシー</a>
+    </div>
+    <h2 id="support-title-ja">VerseGap サポート</h2>
+    <div class="contact">
+      <div>使い方や個人情報に関するお問い合わせ · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>不具合のご連絡には、iOSのバージョンと問題が起きた手順をお書きください。ご自身で入力した聖句やバックアップファイルは送らないでください。</p>
+    </div>
+    <aside aria-labelledby="unlock-ja">
+      <h3 id="unlock-ja">制限中のアプリを今すぐ使いたい</h3>
+      <p>VerseGapで<b>「今日」→「今すぐ制限を解除」→「今日は無料でスキップ」</b>を選ぶと、次の制限開始時刻までアプリを使えます。広告の視聴やインターネット接続は不要です。制限をやめるには<b>「設定」→「制限をオフにする」</b>を選びます。</p>
+    </aside>
+    <h3>練習日数はどう数えますか？</h3>
+    <p>同じ聖句の空欄を、合計7日間、最後まで埋めてください。音読だけでは日数は増えません。同じ日に何度練習しても1日分です。進み具合は訳ごとに記録します。1日の区切りは制限開始時刻で、初期設定は午前6時です。</p>
+    <h3>アプリの制限を設定するには？</h3>
+    <p><b>「設定」→「アプリの制限」</b>でスクリーンタイムを許可し、アプリを1〜20個、個別に選んで毎日の開始時刻を設定します。緊急時に必要なアプリは選ばないでください。今日の練習が終わると、次の開始時刻まで制限が解除されます。</p>
+    <h3>広告が読み込めません</h3>
+    <p>いつでも無料で練習やスキップができます。ご希望の場合は、広告を1本最後まで見ると、1日休んでも連続記録を保つか、背景「星明かりの礼拝堂」を24時間使うことができます。お休みの日は練習日数に含まれません。特典の適用にはGoogleによる確認が必要です。<a href="https://support.google.com/ads/troubleshooter/4578507?hl=ja">不適切な広告を報告する</a></p>
+  </section>
+  <section class="policy" id="privacy-ja" aria-labelledby="policy-title-ja">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>日本語</summary>
+        <nav aria-label="言語">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-ja">サポートに戻る</a>
+    </div>
+    <h2 id="policy-title-ja">プライバシーポリシー</h2>
+    <time datetime="2026-12-29">2026年12月29日施行</time>
+    <p>VerseGapの運営者はTae Wook Kimです。アカウント登録は不要です。個人情報は販売しません。利用者の情報を受け取るサービスにも、本ポリシーと同等以上の保護を求めます。</p>
+    <h3>iPhoneに保存する情報</h3>
+    <p>問題の作成と進み具合の表示のため、ご自身で入力した聖句と章節、選んだ聖句と訳、練習日、復習する単語、お休みやスキップの日を端末に保存します。アプリの設定と背景の特典の有効期限も保存します。音読のガイド機能はマイクを使わず、録音もしません。</p>
+    <p>アプリから開発者やGoogleに、聖句、練習記録、選んだアプリの情報を送ることはありません。練習記録、制限の設定、ウィジェット本文の各ファイルは自動バックアップの対象から除外するよう設定します。その他の設定はiOSがバックアップすることがあります。</p>
+    <h3>スクリーンタイム、通知、ウィジェット</h3>
+    <p>許可を得た場合、制限を管理するため、スクリーンタイムが選択したアプリに発行する名前の分からないトークン、開始時刻、前回の解除時刻を端末内でアプリと拡張機能が共有します。制限をオフにすると選択が消去されます。通知を許可すると、制限画面のボタンを押したときに端末で通知を受け取れます。スクリーンタイムと通知の許可はiPhoneの設定で取り消せます。</p>
+    <p>初期設定ではウィジェットの本文は非表示です。<b>「設定」→「ウィジェットに本文を表示」</b>をオンにすると、ご自身で追加した聖句も含め、章節や一部を空欄にした本文がホーム画面やロック画面で他の人に見えることがあります。問題の表示期限は次の区切り時刻です。この設定をオフにすると、共有した本文を削除します。</p>
+    <h3>書き出し、保管、削除</h3>
+    <p><b>「設定」→「練習記録を書き出す」</b>で、自分の聖句と記録を読み取り可能なJSONファイルに保存できます。保存先のサービスによってはファイルが同期されます。読み込むと現在の聖句と記録が置き換わり、制限の設定は維持されます。書き出したファイルは保存先で別途削除してください。</p>
+    <p>記録は置き換えるか削除するまで残ります。<b>「聖句」</b>でご自身が追加した聖句を左にスワイプして削除すると、その聖句と練習の詳細が消えます。日ごとの活動記録は残ります。端末のアプリデータをすべて消すには、iPhoneで<b>「Appを削除」</b>を選びます。「Appを取り除く」ではデータが残ります。</p>
+    <h3>Googleによる同意の確認と任意の広告</h3>
+    <p>広告を見ない場合も、アプリの起動時に<a href="https://developers.google.com/admob/ios/privacy?hl=ja">Google UMP</a>がGoogleに接続し、同意状況を確認します。IPアドレスから推定したおおよその位置、パフォーマンス情報、同意画面の操作情報を処理する場合があります。特典を選ぶと必要に応じて同意画面を表示します。特典を選び、UMPが広告のリクエストを許可した場合に限り、Google Mobile Adsを起動して広告をリクエストします。</p>
+    <p>VerseGapは<a href="https://support.google.com/admob/answer/7676680?hl=ja">パーソナライズされていない広告</a>をリクエストします。パブリッシャーのファーストパーティIDを無効にし、iOSのトラッキング許可は求めません。<a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=ja">Google AdMob</a>とその広告パートナーは、IPアドレスとそこから推定したおおよその位置、利用可能な端末識別子、広告の表示、アプリや広告の操作、クラッシュやパフォーマンスなどの診断情報を処理する場合があります。広告配信、表示回数の制限、効果測定、分析、不正防止、サービス運営に使用します。</p>
+    <p><b>「設定」→「広告のプライバシー設定」</b>が表示される場合は、そこで同意の変更や撤回ができます。広告を見ずにアプリを使えます。アプリを削除しても、Googleへ送信済みの情報は削除されません。<a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>と<a href="https://policies.google.com/technologies/retention?hl=ja">データの保持と削除について</a>をご確認ください。</p>
+    <h3>お問い合わせとこのウェブサイト</h3>
+    <p>返信のためにメールアドレスとお問い合わせ内容を使用し、対応と法的義務の履行に必要な期間保管します。開示、訂正、削除をご希望の場合は元のメールの送信日または件名を添えて、<a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>までご連絡ください。</p>
+    <p>このページにアクセス解析や広告のスクリプトはありません。<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>はセキュリティのために訪問者のIPアドレスを記録し、保管します。</p>
+    <a class="back" href="#support-ja">サポートに戻る</a>
+  </section>
+</article>
+<article id="pt-PT" lang="pt-PT" aria-label="Suporte do VerseGap">
+  <section id="support-pt-PT" aria-labelledby="support-title-pt-PT">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Português (Portugal)</summary>
+        <nav aria-label="Idioma">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT" aria-current="true">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-pt-PT">Política de privacidade</a>
+    </div>
+    <h2 id="support-title-pt-PT">Suporte do VerseGap</h2>
+    <div class="contact">
+      <div>Apoio e pedidos de privacidade · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>Para comunicar um problema, indica a versão do iOS e os passos que seguiste. Não envies versículos pessoais nem cópias de segurança. Os nomes dos menus seguem o português do Brasil usado na app.</p>
+    </div>
+    <aside aria-labelledby="unlock-pt-PT">
+      <h3 id="unlock-pt-PT">Preciso de abrir já uma app bloqueada</h3>
+      <p>No VerseGap, escolhe <b>Hoje → Abrir apps agora → Pular de graça</b>. As apps ficam disponíveis até ao próximo bloqueio. Não precisas de ver anúncios nem de ligação à Internet. Para desativar o bloqueio, escolhe <b>Ajustes → Desativar bloqueio</b>.</p>
+    </aside>
+    <h3>Como funciona a prática diária?</h3>
+    <p>Preenche todos os espaços do mesmo versículo em sete dias diferentes. Apenas ler ou repetir o exercício no mesmo dia não aumenta a contagem. O progresso é registado por tradução. O dia começa à hora do bloqueio, por predefinição às 6h.</p>
+    <h3>Como configuro o bloqueio?</h3>
+    <p>Em <b>Ajustes → Bloqueio de apps</b>, autoriza o acesso ao Tempo de ecrã, seleciona entre 1 e 20 apps individualmente e define a hora do bloqueio diário. Deixa as apps essenciais desbloqueadas. Quando terminares o exercício, podes voltar a usá-las até ao próximo bloqueio.</p>
+    <h3>E se o anúncio não carregar?</h3>
+    <p>Podes sempre praticar ou saltar o exercício gratuitamente. Se quiseres, vê um anúncio até ao fim para manter a tua sequência num dia de descanso ou usar o fundo «Capela sob as estrelas» durante 24 horas. Um dia de descanso não conta como prática. A recompensa depende da confirmação da Google. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=pt-pt">Denunciar um anúncio impróprio</a>.</p>
+  </section>
+  <section class="policy" id="privacy-pt-PT" aria-labelledby="policy-title-pt-PT">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Português (Portugal)</summary>
+        <nav aria-label="Idioma">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT" aria-current="true">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-pt-PT">Voltar ao suporte</a>
+    </div>
+    <h2 id="policy-title-pt-PT">Política de privacidade</h2>
+    <time datetime="2026-12-29">Em vigor desde 29 de dezembro de 2026</time>
+    <p>Tae Wook Kim é responsável pelo VerseGap. Não precisas de criar uma conta. Não vendemos dados pessoais. Exigimos que os serviços que recebem dados dos utilizadores garantam uma proteção pelo menos equivalente à desta política.</p>
+    <h3>O que fica no teu iPhone</h3>
+    <p>Para preparar os exercícios e mostrar o progresso, o VerseGap guarda os versículos e as referências que adicionaste, o versículo e a tradução que escolheste, as datas de prática, as palavras a rever, os dias de descanso e os dias em que saltaste a prática. Guarda também as preferências e a data e hora de validade do fundo. A leitura guiada não utiliza o microfone nem grava áudio.</p>
+    <p>A app não envia ao programador nem à Google os teus versículos, o histórico de prática ou a seleção de apps. Os ficheiros do histórico, do plano de bloqueio e do texto do widget estão assinalados para exclusão das cópias de segurança automáticas. O iOS pode incluir outras preferências nessas cópias.</p>
+    <h3>Tempo de ecrã, notificações e widgets</h3>
+    <p>Com a tua autorização, o VerseGap e as suas extensões partilham no dispositivo os identificadores do Tempo de ecrã que representam as apps selecionadas sem revelar os seus nomes, o horário e a hora do último desbloqueio. Estes dados permitem gerir o bloqueio. Desativar o bloqueio apaga a seleção. Se permitires, tocar no botão de uma app bloqueada pode gerar uma notificação local. Podes retirar as permissões de Tempo de ecrã e notificações nas Definições do iPhone.</p>
+    <p>Por predefinição, os widgets ocultam o texto. Se ativares <b>Ajustes → Mostrar versículo nos widgets</b>, outras pessoas poderão ver a referência e o versículo com espaços em branco, incluindo textos que introduziste, no ecrã principal ou bloqueado. A apresentação expira no início do próximo dia de prática. Desativa a opção para apagar o texto partilhado.</p>
+    <h3>Exportação, conservação e eliminação</h3>
+    <p>Em <b>Ajustes → Exportar dados da prática</b>, podes guardar um ficheiro JSON legível com os teus versículos e o histórico. O serviço de armazenamento escolhido pode sincronizá-lo. A importação substitui os versículos e registos atuais e mantém as definições de bloqueio. Apaga as cópias exportadas em separado.</p>
+    <p>Os registos são conservados até serem substituídos ou apagados. Em <b>Versículos</b>, passa o dedo para a esquerda sobre um versículo que adicionaste para o apagar com os respetivos detalhes da prática. A atividade diária mantém-se. Para remover todos os dados locais, escolhe <b>Apagar app</b> no iPhone. A opção de desinstalar a app mantendo os documentos preserva os dados.</p>
+    <h3>Consentimento da Google e anúncios opcionais</h3>
+    <p>Ao abrir a app, mesmo que nunca vejas anúncios, a <a href="https://developers.google.com/admob/ios/privacy?hl=pt-pt">plataforma de consentimento da Google (UMP)</a> contacta a Google para verificar as tuas escolhas. Pode tratar a localização aproximada deduzida do IP, dados de desempenho e interações com formulários de consentimento. Ao escolheres uma recompensa, pode aparecer um formulário. O VerseGap só inicia o Google Mobile Ads e solicita um anúncio depois de escolheres uma recompensa e de a UMP permitir o pedido.</p>
+    <p>O VerseGap solicita <a href="https://support.google.com/admob/answer/7676680?hl=pt-pt">anúncios não personalizados</a>, desativa o identificador próprio do editor e não pede autorização de seguimento no iOS. O <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=pt-pt">Google AdMob</a> e os seus parceiros de publicidade podem ainda tratar o endereço IP, a localização aproximada inferida a partir deste, os identificadores disponíveis do dispositivo, as visualizações de anúncios, as interações com a app e os anúncios, falhas, desempenho e outros diagnósticos. Usam estes dados para apresentar anúncios, limitar a frequência, medir resultados, fazer análises, prevenir fraudes e operar os serviços.</p>
+    <p>Quando disponível, abre <b>Ajustes → Privacidade dos anúncios</b> para alterar ou retirar o consentimento. Podes optar por não ver anúncios. Apagar o VerseGap não elimina os dados já enviados à Google. Consulta a <a href="https://policies.google.com/privacy?hl=pt-pt">Política de Privacidade da Google</a> e as suas <a href="https://policies.google.com/technologies/retention?hl=pt-pt">práticas de conservação e eliminação</a>.</p>
+    <h3>E-mail e este site</h3>
+    <p>Usamos o teu endereço de e-mail e a tua mensagem para responder e conservamo-los pelo tempo necessário para resolver o pedido ou cumprir obrigações legais. Para pedir acesso, retificação ou eliminação, escreve para <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a> e indica a data ou o assunto da mensagem original.</p>
+    <p>Esta página não usa scripts de análise ou publicidade. O <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> regista e guarda os endereços IP dos visitantes por motivos de segurança.</p>
+    <a class="back" href="#support-pt-PT">Voltar ao suporte</a>
+  </section>
+</article>
+<article id="pt-BR" lang="pt-BR" aria-label="Suporte do VerseGap">
+  <section id="support-pt-BR" aria-labelledby="support-title-pt-BR">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Português (Brasil)</summary>
+        <nav aria-label="Idioma">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-pt-BR">Política de Privacidade</a>
+    </div>
+    <h2 id="support-title-pt-BR">Suporte do VerseGap</h2>
+    <div class="contact">
+      <div>Suporte e solicitações de privacidade · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>Ao informar um problema, inclua a versão do iOS e os passos que seguiu. Não envie seus versículos nem arquivos de backup.</p>
+    </div>
+    <aside aria-labelledby="unlock-pt-BR">
+      <h3 id="unlock-pt-BR">Preciso abrir um app bloqueado agora</h3>
+      <p>No VerseGap, toque em <b>Hoje → Abrir apps agora → Pular de graça</b>. Os apps ficam liberados até o próximo bloqueio, sem anúncio nem conexão com a internet. Para desativar o bloqueio, toque em <b>Ajustes → Desativar bloqueio</b>.</p>
+    </aside>
+    <h3>Como funciona a prática diária?</h3>
+    <p>Preencha todas as lacunas do mesmo versículo em sete dias diferentes. Só ler ou repetir a prática no mesmo dia não aumenta a contagem. Cada tradução tem um progresso separado. O dia começa na hora do bloqueio, às 6h por padrão.</p>
+    <h3>Como configuro o bloqueio?</h3>
+    <p>Em <b>Ajustes → Bloqueio de apps</b>, permita o acesso ao Tempo de Uso, selecione de 1 a 20 apps individualmente e defina o horário diário. Mantenha os apps essenciais desbloqueados. Ao concluir a prática, você libera os apps até o próximo bloqueio.</p>
+    <h3>E se o anúncio não carregar?</h3>
+    <p>Você sempre pode praticar ou pular de graça. Se quiser, assista a um anúncio até o fim para manter sua sequência em um dia de descanso ou usar o fundo Capela sob as estrelas por 24 horas. O descanso não conta como prática. O Google precisa confirmar a recompensa. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=pt-br">Denunciar um anúncio inadequado</a>.</p>
+  </section>
+  <section class="policy" id="privacy-pt-BR" aria-labelledby="policy-title-pt-BR">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Português (Brasil)</summary>
+        <nav aria-label="Idioma">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-pt-BR">Voltar ao suporte</a>
+    </div>
+    <h2 id="policy-title-pt-BR">Política de Privacidade</h2>
+    <time datetime="2026-12-29">Em vigor desde 29 de dezembro de 2026</time>
+    <p>Tae Wook Kim é responsável pelo VerseGap. Não é preciso criar uma conta. Não vendemos dados pessoais. Exigimos dos serviços que recebem dados dos usuários proteção no mínimo equivalente à desta política.</p>
+    <h3>O que fica no iPhone</h3>
+    <p>Para criar exercícios e mostrar o progresso, o VerseGap salva os textos e as referências que você adicionou, o versículo e a tradução selecionados, as datas de prática, as palavras para revisar e os dias de descanso ou pulados. Também armazena suas preferências e a data e hora de expiração do fundo. A leitura guiada não usa o microfone nem grava áudio.</p>
+    <p>O app não envia seus versículos, histórico de prática ou seleção de apps ao desenvolvedor nem ao Google. Os arquivos com os registros de prática, o plano de bloqueio e o texto do widget são marcados para exclusão dos backups automáticos. O iOS pode fazer backup de outras preferências.</p>
+    <h3>Tempo de Uso, notificações e widgets</h3>
+    <p>Com sua permissão, o VerseGap e suas extensões compartilham no aparelho os tokens do Tempo de Uso que representam os apps sem revelar seus nomes, a programação e a hora do último desbloqueio. Esses dados permitem controlar o bloqueio. Desativá-lo apaga a seleção. Se você permitir, o botão na tela de bloqueio do app pode gerar uma notificação local. Revogue as permissões do Tempo de Uso e de notificações nos Ajustes do iPhone.</p>
+    <p>Por padrão, os widgets ocultam o texto. Se ativar <b>Ajustes → Mostrar versículo nos widgets</b>, outras pessoas poderão ver a referência e o versículo com lacunas, inclusive textos seus, na Tela de Início ou Bloqueada. A exibição expira no início do próximo dia de prática. Desative a opção para remover o texto compartilhado.</p>
+    <h3>Exportação, retenção e exclusão</h3>
+    <p>Em <b>Ajustes → Exportar dados da prática</b>, salve um arquivo JSON legível com seus versículos e seu histórico. O serviço de armazenamento escolhido pode sincronizá-lo. A importação substitui os versículos e registros atuais e preserva os ajustes de bloqueio. Apague as cópias exportadas separadamente.</p>
+    <p>Os registros ficam salvos até serem substituídos ou apagados. Em <b>Versículos</b>, deslize para a esquerda em um versículo que você adicionou e apague-o com os detalhes da prática. A atividade diária permanece. Para remover todos os dados locais, escolha <b>Apagar App</b> no iPhone. A opção Desinstalar App preserva os dados.</p>
+    <h3>Consentimento do Google e anúncios opcionais</h3>
+    <p>Ao abrir o app, mesmo sem ver anúncios, a <a href="https://developers.google.com/admob/ios/privacy?hl=pt-br">plataforma de consentimento do Google (UMP)</a> se conecta ao Google para verificar suas escolhas. Pode processar a localização aproximada estimada pelo IP, dados de desempenho e interações com formulários de consentimento. Ao escolher uma recompensa, você pode ver um formulário. O VerseGap só inicia o Google Mobile Ads e solicita um anúncio depois que você escolhe uma recompensa e a UMP permite o pedido.</p>
+    <p>O VerseGap solicita <a href="https://support.google.com/admob/answer/7676680?hl=pt-br">anúncios não personalizados</a>, desativa o identificador próprio do editor e não pede permissão de rastreamento do iOS. O <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=pt-br">Google AdMob</a> e seus parceiros de publicidade ainda podem processar o endereço IP, a localização aproximada estimada por ele, identificadores disponíveis do dispositivo, visualizações de anúncios, interações com o app e os anúncios, falhas, desempenho e outros diagnósticos. Usam esses dados para exibir anúncios, limitar a frequência, medir resultados, fazer análises, prevenir fraudes e operar os serviços.</p>
+    <p>Quando disponível, use <b>Ajustes → Privacidade dos anúncios</b> para mudar ou retirar o consentimento. Você pode dispensar todos os anúncios. Apagar o VerseGap não exclui dados já enviados ao Google. Consulte a <a href="https://policies.google.com/privacy?hl=pt-br">Política de Privacidade do Google</a> e suas <a href="https://policies.google.com/technologies/retention?hl=pt-br">práticas de retenção e exclusão</a>.</p>
+    <h3>E-mail e este site</h3>
+    <p>Usamos seu endereço de e-mail e sua mensagem para responder e os mantemos pelo tempo necessário para resolver a solicitação ou cumprir obrigações legais. Para pedir acesso, correção ou exclusão, escreva para <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a> com a data ou o assunto da mensagem original.</p>
+    <p>Esta página não usa scripts de análise ou publicidade. O <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> registra e armazena os endereços IP dos visitantes por segurança.</p>
+    <a class="back" href="#support-pt-BR">Voltar ao suporte</a>
+  </section>
+</article>
+<article id="es" lang="es" aria-label="Soporte de VerseGap">
+  <section id="support-es" aria-labelledby="support-title-es">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Español</summary>
+        <nav aria-label="Idioma">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es" aria-current="true">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-es">Política de privacidad</a>
+    </div>
+    <h2 id="support-title-es">Soporte de VerseGap</h2>
+    <div class="contact">
+      <div>Ayuda y consultas de privacidad · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>Al informar de un problema, indica tu versión de iOS y los pasos que seguiste. Evita incluir versículos personales o copias de seguridad.</p>
+    </div>
+    <aside aria-labelledby="unlock-es">
+      <h3 id="unlock-es">Necesito abrir una app bloqueada ahora</h3>
+      <p>Abre VerseGap y elige <b>Hoy → Abrir las apps ahora → Saltar hoy gratis</b>. Las apps quedarán disponibles hasta el próximo bloqueo. No necesitas ver anuncios ni conectarte a internet. Para quitar el bloqueo, elige <b>Ajustes → Desactivar bloqueo</b>.</p>
+    </aside>
+    <h3>¿Cómo funciona la práctica diaria?</h3>
+    <p>Completa todos los espacios del mismo versículo en siete días distintos. Leer sin hacer el ejercicio o repetirlo el mismo día no suma días. Cada traducción tiene su propio progreso. El día comienza a la hora del bloqueo, a las 6:00 de forma predeterminada.</p>
+    <h3>¿Cómo configuro el bloqueo de apps?</h3>
+    <p>En <b>Ajustes → Bloqueo de apps</b>, autoriza el acceso a Tiempo de uso, elige entre 1 y 20 apps individuales y fija la hora del bloqueo diario. Deja libres las apps esenciales. Al terminar el ejercicio, podrás usar las apps hasta el próximo bloqueo.</p>
+    <h3>¿Qué hago si no se carga un anuncio?</h3>
+    <p>Siempre puedes practicar o saltarte el ejercicio gratis. Si quieres, puedes ver un anuncio completo para mantener tu racha durante un día de descanso o activar el fondo Capilla bajo las estrellas durante 24 horas. El descanso no cuenta como práctica. Google debe confirmar la recompensa. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=es">Informar de un anuncio inapropiado</a>.</p>
+  </section>
+  <section class="policy" id="privacy-es" aria-labelledby="policy-title-es">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Español</summary>
+        <nav aria-label="Idioma">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es" aria-current="true">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-es">Volver al soporte</a>
+    </div>
+    <h2 id="policy-title-es">Política de privacidad</h2>
+    <time datetime="2026-12-29">Vigente desde el 29 de diciembre de 2026</time>
+    <p>Tae Wook Kim es responsable de VerseGap. No necesitas una cuenta. No vendemos datos personales. Exigimos que los servicios que reciben datos de los usuarios ofrezcan una protección al menos equivalente a la prevista en esta política.</p>
+    <h3>Qué se guarda en tu iPhone</h3>
+    <p>Para preparar ejercicios y mostrar tu progreso, VerseGap guarda tus versículos y referencias, el versículo y la traducción que elijas, las fechas de práctica, las palabras por repasar y los días de descanso o sin ejercicio. También guarda tus preferencias y cuándo caduca el fondo obtenido como recompensa. La lectura guiada no usa el micrófono ni graba audio.</p>
+    <p>VerseGap no envía tus versículos, tu historial de práctica ni tu selección de apps al desarrollador ni a Google. La app marca los registros de práctica, la configuración del bloqueo y el texto del widget para excluirlos de las copias de seguridad automáticas. iOS puede incluir otras preferencias en esas copias.</p>
+    <h3>Tiempo de uso, notificaciones y widgets</h3>
+    <p>Con tu permiso, VerseGap y sus extensiones comparten en el dispositivo los identificadores opacos de Tiempo de uso de las apps elegidas, el horario y la hora del último desbloqueo para gestionar el bloqueo. Al desactivarlo, se borra la selección. Si lo permites, al tocar el botón de una app bloqueada puedes recibir una notificación local. Puedes revocar los permisos de Tiempo de uso y notificaciones en los ajustes del iPhone.</p>
+    <p>El texto del widget está oculto de forma predeterminada. Si activas <b>Ajustes → Mostrar el versículo en los widgets</b>, otras personas podrán ver la referencia y el versículo parcialmente oculto, incluso si lo escribiste tú, en la pantalla de inicio o de bloqueo. El ejercicio caduca al comenzar el siguiente día de práctica. Desactiva la opción para borrar el texto compartido.</p>
+    <h3>Exportación, conservación y eliminación</h3>
+    <p>En <b>Ajustes → Exportar datos de práctica</b>, puedes guardar un archivo JSON legible con tus versículos e historial. El servicio de almacenamiento que elijas podría sincronizarlo. Al importar, se reemplazan tus versículos y registros de práctica sin cambiar los ajustes de bloqueo. Elimina por separado las copias exportadas.</p>
+    <p>Los registros se conservan hasta que los sustituyas o elimines. En <b>Versículos</b>, desliza un versículo personal hacia la izquierda para eliminarlo junto con sus datos de práctica. Se conserva tu actividad diaria. Para borrar todos los datos locales de VerseGap, elige <b>Eliminar app</b> en el iPhone. Si solo desinstalas la app para liberar espacio, los datos se conservan.</p>
+    <h3>Consentimiento de Google y anuncios opcionales</h3>
+    <p>Al abrir la app, <a href="https://developers.google.com/admob/ios/privacy?hl=es">Google UMP</a> se conecta a Google para comprobar tus opciones de privacidad, aunque nunca veas anuncios. Puede tratar tu ubicación aproximada a partir de la IP, datos de rendimiento e interacciones con los formularios de consentimiento. Al elegir una recompensa puede aparecer uno de estos formularios. VerseGap solo inicia Google Mobile Ads y solicita un anuncio cuando eliges una recompensa y UMP permite la solicitud.</p>
+    <p>VerseGap solicita <a href="https://support.google.com/admob/answer/7676680?hl=es">anuncios no personalizados</a>, desactiva el identificador propio del editor y no solicita permiso de rastreo en iOS. <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=es">Google AdMob</a> y sus socios publicitarios pueden tratar la dirección IP, la ubicación aproximada deducida de ella, los identificadores de dispositivo disponibles, los anuncios vistos, las interacciones con la app y los anuncios, los fallos, el rendimiento y otros datos de diagnóstico. Los usan para mostrar anuncios, limitar su frecuencia, medir y analizar resultados, prevenir el fraude y prestar el servicio.</p>
+    <p>Si está disponible, abre <b>Ajustes → Privacidad de los anuncios</b> para cambiar o retirar tu consentimiento. Puedes prescindir de todos los anuncios opcionales. Al eliminar VerseGap no se borran los datos ya enviados a Google. Consulta la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a> y sus <a href="https://policies.google.com/technologies/retention?hl=es">prácticas de conservación y eliminación</a>.</p>
+    <h3>Correo electrónico y sitio web</h3>
+    <p>Usamos tu dirección de correo y tu mensaje para responderte y los conservamos el tiempo necesario para resolver tu consulta o cumplir las obligaciones legales. Para solicitar acceso, corrección o eliminación, escribe a <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a> e indica la fecha o el asunto del mensaje original.</p>
+    <p>Esta página no usa scripts de análisis ni de publicidad. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> registra y almacena las direcciones IP de los visitantes por seguridad.</p>
+    <a class="back" href="#support-es">Volver al soporte</a>
+  </section>
+</article>
+<article id="de" lang="de" aria-label="VerseGap-Support">
+  <section id="support-de" aria-labelledby="support-title-de">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Deutsch</summary>
+        <nav aria-label="Sprache">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-de">Datenschutzerklärung</a>
+    </div>
+    <h2 id="support-title-de">VerseGap-Support</h2>
+    <div class="contact">
+      <div>Hilfe und Datenschutzanfragen · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>Gib bei einer Fehlermeldung deine iOS-Version und die einzelnen Schritte an. Lass persönliche Verse und Sicherungsdateien weg.</p>
+    </div>
+    <aside aria-labelledby="unlock-de">
+      <h3 id="unlock-de">Ich muss eine gesperrte App sofort öffnen</h3>
+      <p>Öffne VerseGap und wähle <b>Heute → Apps jetzt freigeben → Heute kostenlos überspringen</b>. Die Apps bleiben bis zur nächsten Sperre verfügbar. Du brauchst dafür weder Werbung noch Internet. Um die Sperre aufzuheben, wähle <b>Einstellungen → App-Sperre deaktivieren</b>.</p>
+    </aside>
+    <h3>Wie funktioniert das tägliche Üben?</h3>
+    <p>Fülle an sieben verschiedenen Tagen alle Lücken desselben Verses aus. Lesen allein oder weitere Wiederholungen am selben Tag erhöhen die Zahl der Übungstage nicht. Jede Übersetzung hat ihren eigenen Fortschritt. Der Tag beginnt zur eingestellten Sperrzeit, standardmäßig um 6 Uhr.</p>
+    <h3>Wie richte ich die App-Sperre ein?</h3>
+    <p>Erlaube unter <b>Einstellungen → App-Sperre</b> den Zugriff auf die Bildschirmzeit. Wähle 1 bis 20 einzelne Apps und lege die tägliche Sperrzeit fest. Lass wichtige Apps frei. Nach der Übung kannst du die ausgewählten Apps bis zur nächsten Sperre nutzen.</p>
+    <h3>Was mache ich, wenn eine Anzeige nicht lädt?</h3>
+    <p>Du kannst jederzeit üben oder kostenlos überspringen. Schaust du dir freiwillig eine Anzeige bis zum Ende an, kannst du deine laufende Serie über einen Ruhetag erhalten oder den Hintergrund „Kapelle im Sternenlicht“ für 24 Stunden freischalten. Der Ruhetag zählt nicht als Übungstag. Google muss die Belohnung bestätigen. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=de">Unangemessene Anzeige melden</a>.</p>
+  </section>
+  <section class="policy" id="privacy-de" aria-labelledby="policy-title-de">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Deutsch</summary>
+        <nav aria-label="Sprache">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de" aria-current="true">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-de">Zurück zum Support</a>
+    </div>
+    <h2 id="policy-title-de">Datenschutzerklärung</h2>
+    <time datetime="2026-12-29">Gültig ab 29. Dezember 2026</time>
+    <p>Tae Wook Kim betreibt VerseGap. Du brauchst kein Konto. Wir verkaufen keine personenbezogenen Daten. Dienste, die Nutzerdaten erhalten, müssen mindestens denselben Schutz bieten, den diese Datenschutzerklärung vorsieht.</p>
+    <h3>Was auf deinem iPhone bleibt</h3>
+    <p>Für Übungen und Fortschrittsanzeigen speichert VerseGap eigene Verse mit Bibelstellen, den ausgewählten Vers, die Übersetzung, Übungstage, Wörter zum Wiederholen, Ruhetage und übersprungene Tage. Außerdem speichert die App deine Einstellungen und die Ablaufzeit des freigeschalteten Hintergrunds. Beim geführten Lesen nutzt die App kein Mikrofon und nimmt keinen Ton auf.</p>
+    <p>VerseGap sendet weder deine Verse noch deinen Übungsverlauf oder deine App-Auswahl an den Entwickler oder Google. Die App kennzeichnet Übungsprotokoll, Sperrplan und Widget-Text zum Ausschluss von automatischen Backups. iOS kann andere Einstellungen sichern.</p>
+    <h3>Bildschirmzeit, Mitteilungen und Widgets</h3>
+    <p>Mit deiner Erlaubnis teilen VerseGap und seine Erweiterungen die undurchsichtigen Bildschirmzeit-Tokens der gewählten Apps, den Zeitplan und die letzte Freigabezeit auf dem Gerät, um die Sperre zu steuern. Beim Deaktivieren der Sperre wird die Auswahl gelöscht. Wenn du es erlaubst, kann ein Tipp auf die Taste in einer gesperrten App eine lokale Mitteilung auslösen. Du kannst die Zugriffsrechte für Bildschirmzeit und Mitteilungen in den iPhone-Einstellungen widerrufen.</p>
+    <p>Der Widget-Text ist standardmäßig ausgeblendet. Aktivierst du <b>Einstellungen → Bibeltext im Widget anzeigen</b>, können andere auf dem Home- oder Sperrbildschirm die Bibelstelle und den Lückentext sehen, auch bei selbst eingegebenen Versen. Mit Beginn des nächsten Übungstages läuft die Aufgabe ab. Deaktiviere die Option, um den geteilten Text zu entfernen.</p>
+    <h3>Export, Aufbewahrung und Löschung</h3>
+    <p>Unter <b>Einstellungen → Übungsdaten exportieren</b> kannst du eine lesbare JSON-Datei mit deinen eigenen Versen und deinem Verlauf speichern. Dein Speicheranbieter kann sie synchronisieren. Ein Import ersetzt deine Verse und Übungsdaten. Die App-Sperre bleibt unverändert. Lösche exportierte Kopien separat.</p>
+    <p>Einträge bleiben gespeichert, bis du sie ersetzt oder löschst. Wische unter <b>Verse</b> bei einem eigenen Vers nach links, um ihn samt Übungsdetails zu löschen. Die Tagesübersicht bleibt erhalten. Um alle lokalen App-Daten zu entfernen, wähle auf deinem iPhone <b>App löschen</b>. Beim Auslagern bleiben die Daten erhalten.</p>
+    <h3>Einwilligung bei Google und freiwillige Werbung</h3>
+    <p>Beim Start fragt <a href="https://developers.google.com/admob/ios/privacy?hl=de">Google UMP</a> deine Datenschutzauswahl bei Google ab, auch wenn du nie Werbung ansiehst. Dabei kann UMP den aus der IP-Adresse abgeleiteten ungefähren Standort, Leistungsdaten und Interaktionen mit Einwilligungsformularen verarbeiten. Wenn du eine Belohnung auswählst, kann ein solches Formular erscheinen. VerseGap startet Google Mobile Ads und fordert eine Anzeige erst an, wenn du eine Belohnung auswählst und UMP die Anfrage zulässt.</p>
+    <p>VerseGap fordert <a href="https://support.google.com/admob/answer/7676680?hl=de">nicht personalisierte Anzeigen</a> an, deaktiviert die eigene Publisher-ID für Nutzer und bittet nicht um die iOS-Tracking-Erlaubnis. <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=de">Google AdMob</a> und seine Werbepartner können dennoch die IP-Adresse, den daraus abgeleiteten ungefähren Standort, verfügbare Gerätekennungen, Anzeigenaufrufe, Interaktionen mit App und Werbung, Abstürze, Leistungsdaten und weitere Diagnosedaten verarbeiten. Das dient der Anzeigenauslieferung, Häufigkeitsbegrenzung, Messung, Analyse, Betrugsprävention und dem Betrieb des Dienstes.</p>
+    <p>Falls verfügbar, kannst du unter <b>Einstellungen → Datenschutz für Werbung</b> deine Einwilligung ändern oder widerrufen. Du kannst ganz auf Werbung verzichten. Beim Löschen von VerseGap bleiben bereits an Google gesendete Daten erhalten. Weitere Informationen findest du in <a href="https://policies.google.com/privacy?hl=de">Googles Datenschutzerklärung</a> und den <a href="https://policies.google.com/technologies/retention?hl=de">Hinweisen zur Aufbewahrung und Löschung</a>.</p>
+    <h3>E-Mail und diese Website</h3>
+    <p>Wir verwenden deine E-Mail-Adresse und deine Nachricht für die Antwort und speichern sie so lange, wie es zur Bearbeitung deiner Anfrage oder zur Erfüllung rechtlicher Pflichten nötig ist. Für Auskunft, Berichtigung oder Löschung schreibe mit Datum oder Betreff der ursprünglichen Nachricht an <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>.</p>
+    <p>Diese Seite verwendet keine Analyse- oder Werbeskripte. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> protokolliert und speichert IP-Adressen der Besucher aus Sicherheitsgründen.</p>
+    <a class="back" href="#support-de">Zurück zum Support</a>
+  </section>
+</article>
+<article id="fr" lang="fr" aria-label="Assistance VerseGap">
+  <section id="support-fr" aria-labelledby="support-title-fr">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Français</summary>
+        <nav aria-label="Langue">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr" aria-current="true">Français</a>
+          <a href="#support-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-fr">Politique de confidentialité</a>
+    </div>
+    <h2 id="support-title-fr">Assistance VerseGap</h2>
+    <div class="contact">
+      <div>Aide et demandes concernant la confidentialité · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>Pour signaler un problème, précisez votre version d’iOS et les étapes suivies. Évitez de joindre des versets personnels ou des fichiers de sauvegarde.</p>
+    </div>
+    <aside aria-labelledby="unlock-fr">
+      <h3 id="unlock-fr">Je dois ouvrir une app bloquée tout de suite</h3>
+      <p>Ouvrez VerseGap et choisissez <b>Aujourd’hui → Ouvrir les apps maintenant → Passer sans frais</b>. Les apps restent accessibles jusqu’au prochain blocage. Vous n’avez besoin ni de regarder une publicité ni de vous connecter à Internet. Pour supprimer le blocage, choisissez <b>Réglages → Désactiver le blocage</b>.</p>
+    </aside>
+    <h3>Comment fonctionne l’entraînement quotidien ?</h3>
+    <p>Complétez tous les blancs du même verset sur sept jours différents. La lecture seule et les révisions supplémentaires le même jour n’ajoutent pas de journée au compteur. Chaque traduction a son propre suivi. La journée commence à l’heure du blocage, à 6 h par défaut.</p>
+    <h3>Comment configurer le blocage des apps ?</h3>
+    <p>Dans <b>Réglages → Blocage des apps</b>, autorisez l’accès à Temps d’écran, sélectionnez 1 à 20 apps individuellement et réglez l’heure du blocage quotidien. Laissez les apps indispensables accessibles. Une fois l’exercice terminé, vous pourrez utiliser les apps jusqu’au prochain blocage.</p>
+    <h3>Que faire si une publicité ne se charge pas ?</h3>
+    <p>Vous pouvez toujours faire l’exercice ou passer sans frais. Si vous le souhaitez, regardez une publicité jusqu’au bout pour préserver votre série pendant un jour de repos ou activer le fond Chapelle sous les étoiles pendant 24 heures. Le jour de repos ne compte pas comme entraînement. Google doit confirmer la récompense. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=fr">Signaler une publicité inappropriée</a>.</p>
+  </section>
+  <section class="policy" id="privacy-fr" aria-labelledby="policy-title-fr">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Français</summary>
+        <nav aria-label="Langue">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr" aria-current="true">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-fr">Retour à l’assistance</a>
+    </div>
+    <h2 id="policy-title-fr">Politique de confidentialité</h2>
+    <time datetime="2026-12-29">En vigueur depuis le 29 décembre 2026</time>
+    <p>Tae Wook Kim exploite VerseGap. Aucun compte n’est nécessaire. Nous ne vendons pas de données personnelles. Nous exigeons que les services qui reçoivent des données des utilisateurs offrent une protection au moins équivalente à celle prévue par la présente politique.</p>
+    <h3>Ce qui reste sur votre iPhone</h3>
+    <p>Pour préparer les exercices et afficher vos progrès, VerseGap enregistre vos versets personnels et leurs références, le verset et la traduction choisis, les dates d’entraînement, les mots à revoir, les jours de repos et les jours passés sans exercice. L’app conserve aussi vos préférences et la date d’expiration du fond obtenu en récompense. La lecture guidée n’utilise pas le micro et n’enregistre aucun son.</p>
+    <p>VerseGap ne transmet ni vos versets ni votre historique d’entraînement ni votre sélection d’apps au développeur ou à Google. L’app indique à iOS d’exclure des sauvegardes automatiques le journal des exercices, la configuration du blocage et le texte du widget. iOS peut sauvegarder d’autres préférences.</p>
+    <h3>Temps d’écran, notifications et widgets</h3>
+    <p>Avec votre autorisation, VerseGap et ses extensions partagent sur l’appareil les identifiants opaques fournis par Temps d’écran pour les apps choisies, l’horaire et l’heure du dernier déblocage afin de gérer le blocage. Désactiver le blocage efface la sélection. Si vous l’autorisez, toucher le bouton dans une app bloquée peut déclencher une notification locale. Vous pouvez révoquer les autorisations de Temps d’écran et des notifications dans les réglages de l’iPhone.</p>
+    <p>Le texte du widget est masqué par défaut. Si vous activez <b>Réglages → Afficher le verset dans les widgets</b>, d’autres personnes pourront voir la référence et le verset partiellement masqué, y compris le texte que vous avez saisi, sur l’écran d’accueil ou l’écran verrouillé. L’exercice expire au début de la journée d’entraînement suivante. Désactivez l’option pour effacer le texte partagé.</p>
+    <h3>Exportation, conservation et suppression</h3>
+    <p>Dans <b>Réglages → Exporter mes exercices</b>, vous pouvez enregistrer un fichier JSON lisible contenant vos versets personnels et votre historique. Le service de stockage choisi peut le synchroniser. L’importation remplace vos versets et vos exercices sans modifier les réglages du blocage. Supprimez séparément les copies exportées.</p>
+    <p>Les données restent enregistrées jusqu’à leur remplacement ou leur suppression. Dans <b>Versets</b>, balayez un verset personnel vers la gauche pour le supprimer avec le détail des exercices associés. Votre activité quotidienne reste enregistrée. Pour effacer toutes les données locales de l’app, choisissez <b>Supprimer l’app</b> sur votre iPhone. Décharger l’app conserve ses données.</p>
+    <h3>Consentement Google et publicités facultatives</h3>
+    <p>Au démarrage, <a href="https://developers.google.com/admob/ios/privacy?hl=fr">Google UMP</a> contacte Google pour vérifier vos choix de confidentialité, même si vous ne regardez jamais de publicité. Il peut traiter la position approximative déduite de votre adresse IP, des données de performance et vos interactions avec les formulaires de consentement. Un tel formulaire peut apparaître lorsque vous choisissez une récompense. VerseGap ne lance Google Mobile Ads et ne demande une publicité que si vous choisissez une récompense et qu’UMP autorise la demande.</p>
+    <p>VerseGap demande des <a href="https://support.google.com/admob/answer/7676680?hl=fr">publicités non personnalisées</a>, désactive l’identifiant propriétaire de l’éditeur et ne sollicite pas l’autorisation de suivi d’iOS. <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=fr">Google AdMob</a> et ses partenaires publicitaires peuvent néanmoins traiter l’adresse IP, la position approximative déduite de celle-ci, les identifiants disponibles de l’appareil, les publicités vues, les interactions avec l’app et les publicités, les plantages, les performances et d’autres données de diagnostic. Ces données servent à diffuser les publicités, à limiter leur fréquence, à mesurer et analyser les résultats, à prévenir la fraude et à assurer le fonctionnement du service.</p>
+    <p>Si l’option est disponible, ouvrez <b>Réglages → Choix publicitaires</b> pour modifier ou retirer votre consentement. Vous pouvez renoncer à toutes les publicités facultatives. Supprimer VerseGap n’efface pas les données déjà transmises à Google. Consultez les <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a> et ses <a href="https://policies.google.com/technologies/retention?hl=fr">pratiques de conservation et de suppression</a>.</p>
+    <h3>Courriels et site web</h3>
+    <p>Nous utilisons votre adresse électronique et votre message pour vous répondre et les conservons le temps nécessaire au traitement de votre demande ou au respect de nos obligations légales. Pour demander l’accès, la rectification ou la suppression de vos données, écrivez à <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a> en précisant la date ou l’objet du message initial.</p>
+    <p>Cette page n’utilise aucun script d’analyse ou de publicité. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> enregistre et conserve les adresses IP des visiteurs à des fins de sécurité.</p>
+    <a class="back" href="#support-fr">Retour à l’assistance</a>
+  </section>
+</article>
+<article id="it" lang="it" aria-label="Assistenza VerseGap">
+  <section id="support-it" aria-labelledby="support-title-it">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Italiano</summary>
+        <nav aria-label="Lingua">
+          <a href="#support-en" lang="en" hreflang="en">English</a>
+          <a href="#support-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#support-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#support-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#support-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#support-es" lang="es" hreflang="es">Español</a>
+          <a href="#support-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#support-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#support-it" lang="it" hreflang="it" aria-current="true">Italiano</a>
+        </nav>
+      </details>
+      <a href="#privacy-it">Informativa sulla privacy</a>
+    </div>
+    <h2 id="support-title-it">Assistenza VerseGap</h2>
+    <div class="contact">
+      <div>Assistenza e richieste sulla privacy · <span lang="en">Tae Wook Kim</span></div>
+      <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a>
+      <p>Quando segnali un problema, indica la versione di iOS e i passaggi che hai seguito. Evita di allegare versetti personali o file di backup.</p>
+    </div>
+    <aside aria-labelledby="unlock-it">
+      <h3 id="unlock-it">Devo aprire subito un’app bloccata</h3>
+      <p>Apri VerseGap e scegli <b>Oggi → Apri le app ora → Salta gratis</b>. Le app restano accessibili fino al prossimo blocco. Non occorre guardare annunci né collegarsi a internet. Per rimuovere il blocco, scegli <b>Impostazioni → Disattiva il blocco</b>.</p>
+    </aside>
+    <h3>Come funziona la pratica quotidiana?</h3>
+    <p>Completa tutti gli spazi vuoti dello stesso versetto in sette giorni diversi. La sola lettura e i ripassi aggiuntivi nello stesso giorno non aumentano il conteggio. Ogni traduzione ha i propri progressi. Il giorno inizia all’ora del blocco, impostata inizialmente alle 6:00.</p>
+    <h3>Come configuro il blocco delle app?</h3>
+    <p>In <b>Impostazioni → Blocco app</b>, autorizza l’accesso a Tempo di utilizzo, scegli da 1 a 20 singole app e imposta l’ora del blocco giornaliero. Lascia libere le app essenziali. Una volta completato l’esercizio, potrai usare le app fino al prossimo blocco.</p>
+    <h3>Cosa faccio se un annuncio non si carica?</h3>
+    <p>Puoi sempre esercitarti o saltare gratis. Se vuoi, puoi guardare un annuncio fino alla fine per mantenere la serie durante un giorno di riposo o sbloccare lo sfondo Cappella sotto le stelle per 24 ore. Il riposo non conta come pratica. Google deve confermare il premio. <a href="https://support.google.com/ads/troubleshooter/4578507?hl=it">Segnala un annuncio inappropriato</a>.</p>
+  </section>
+  <section class="policy" id="privacy-it" aria-labelledby="policy-title-it">
+    <div class="tools">
+      <details>
+        <summary><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></svg>Italiano</summary>
+        <nav aria-label="Lingua">
+          <a href="#privacy-en" lang="en" hreflang="en">English</a>
+          <a href="#privacy-ko" lang="ko" hreflang="ko">한국어</a>
+          <a href="#privacy-ja" lang="ja" hreflang="ja">日本語</a>
+          <a href="#privacy-pt-PT" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a>
+          <a href="#privacy-pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="#privacy-es" lang="es" hreflang="es">Español</a>
+          <a href="#privacy-de" lang="de" hreflang="de">Deutsch</a>
+          <a href="#privacy-fr" lang="fr" hreflang="fr">Français</a>
+          <a href="#privacy-it" lang="it" hreflang="it" aria-current="true">Italiano</a>
+        </nav>
+      </details>
+      <a href="#support-it">Torna all’assistenza</a>
+    </div>
+    <h2 id="policy-title-it">Informativa sulla privacy</h2>
+    <time datetime="2026-12-29">In vigore dal 29 dicembre 2026</time>
+    <p>Tae Wook Kim gestisce VerseGap. Non occorre un account. Non vendiamo dati personali. Richiediamo ai servizi che ricevono dati degli utenti una protezione almeno equivalente a quella prevista da questa informativa.</p>
+    <h3>Cosa resta sul tuo iPhone</h3>
+    <p>Per preparare gli esercizi e mostrarti i progressi, VerseGap salva i tuoi versetti con i riferimenti, il versetto e la traduzione scelti, le date degli esercizi, le parole da ripassare, i giorni di riposo e quelli saltati. Salva inoltre le preferenze e la scadenza dello sfondo ottenuto come premio. La lettura guidata non usa il microfono e non registra audio.</p>
+    <p>VerseGap non invia allo sviluppatore o a Google i tuoi versetti, la cronologia degli esercizi o la selezione delle app. L’app contrassegna il registro degli esercizi, il piano di blocco e il testo del widget per escluderli dai backup automatici. iOS può includere altre preferenze nei backup.</p>
+    <h3>Tempo di utilizzo, notifiche e widget</h3>
+    <p>Con il tuo permesso, VerseGap e le sue estensioni condividono sul dispositivo i token opachi di Tempo di utilizzo delle app scelte, l’orario programmato e l’ora dell’ultimo sblocco per gestire il blocco. Quando lo disattivi, la selezione viene cancellata. Se lo consenti, toccando il pulsante in un’app bloccata puoi ricevere una notifica locale. Puoi revocare le autorizzazioni per Tempo di utilizzo e le notifiche nelle impostazioni di iPhone.</p>
+    <p>Per impostazione predefinita il testo del widget è nascosto. Se attivi <b>Impostazioni → Mostra il versetto nei widget</b>, altre persone potrebbero vedere sulla schermata Home o di blocco il riferimento e il versetto con alcune parole nascoste, anche se hai inserito tu il testo. L’esercizio scade all’inizio del giorno di pratica successivo. Disattiva l’opzione per rimuovere il testo condiviso.</p>
+    <h3>Esportazione, conservazione ed eliminazione</h3>
+    <p>In <b>Impostazioni → Esporta dati di pratica</b>, puoi salvare un file JSON leggibile con i tuoi versetti e la cronologia. Il servizio di archiviazione scelto potrebbe sincronizzarlo. L’importazione sostituisce i versetti e i dati degli esercizi senza cambiare le impostazioni di blocco. Elimina separatamente le copie esportate.</p>
+    <p>I dati restano finché non li sostituisci o elimini. In <b>Versetti</b>, scorri verso sinistra su un versetto personale per eliminarlo insieme ai dettagli degli esercizi. L’attività giornaliera resta. Per rimuovere tutti i dati locali dell’app, scegli <b>Elimina app</b> su iPhone. Se disinstalli l’app per liberare spazio, i dati restano.</p>
+    <h3>Consenso di Google e annunci facoltativi</h3>
+    <p>All’avvio, <a href="https://developers.google.com/admob/ios/privacy?hl=it">Google UMP</a> contatta Google per verificare le tue scelte sulla privacy, anche se non guardi mai annunci. Può trattare la posizione approssimativa ricavata dall’indirizzo IP, i dati sulle prestazioni e le interazioni con i moduli di consenso. Quando scegli un premio può comparire un modulo di consenso. VerseGap avvia Google Mobile Ads e richiede un annuncio solo se scegli un premio e UMP consente la richiesta.</p>
+    <p>VerseGap richiede <a href="https://support.google.com/admob/answer/7676680?hl=it">annunci non personalizzati</a>, disattiva l’ID proprietario del publisher e non richiede il permesso di tracciamento di iOS. <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=it">Google AdMob</a> e i suoi partner pubblicitari possono comunque trattare l’indirizzo IP, la posizione approssimativa che ne deriva, gli identificativi disponibili del dispositivo, le visualizzazioni degli annunci, le interazioni con l’app e gli annunci, gli arresti anomali, le prestazioni e altri dati diagnostici. Li usano per mostrare gli annunci, limitarne la frequenza, misurare e analizzare i risultati, prevenire le frodi e gestire il servizio.</p>
+    <p>Se disponibile, apri <b>Impostazioni → Privacy degli annunci</b> per modificare o revocare il consenso. Puoi evitare tutti gli annunci facoltativi. Eliminare VerseGap non cancella i dati già inviati a Google. Consulta le <a href="https://policies.google.com/privacy?hl=it">Norme sulla privacy di Google</a> e le <a href="https://policies.google.com/technologies/retention?hl=it">prassi di conservazione ed eliminazione dei dati</a>.</p>
+    <h3>Email e sito web</h3>
+    <p>Usiamo il tuo indirizzo email e il messaggio per risponderti e li conserviamo per il tempo necessario a risolvere la richiesta o ad adempiere agli obblighi di legge. Per chiedere accesso, rettifica o cancellazione, scrivi a <a href="mailto:ktu6593@naver.com?subject=VerseGap">ktu6593@naver.com</a> indicando la data o l’oggetto del messaggio originale.</p>
+    <p>Questa pagina non usa script di analisi o pubblicità. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> registra e conserva gli indirizzi IP dei visitatori per motivi di sicurezza.</p>
+    <a class="back" href="#support-it">Torna all’assistenza</a>
+  </section>
+</article>
+</main>
+</body>
+</html>
