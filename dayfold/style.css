@@ -1,0 +1,170 @@
+:root {
+  --paper: #f6f4ee;
+  --ink: #1a1a17;
+  --soft: #4c4b45;
+  --rule: #d7d5ca;
+  --poppy: #f3441d;
+  --rust: #af2a0b;
+  color: var(--ink);
+  background: var(--paper);
+  font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Helvetica Neue", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+* { box-sizing: border-box; }
+body {
+  width: min(88%, 45rem);
+  margin: auto;
+  overflow-wrap: anywhere;
+  letter-spacing: -.012em;
+}
+:lang(ko) { word-break: keep-all; }
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .25em;
+}
+a:hover, summary:hover { color: var(--rust); }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; }
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  transform: translateY(-200%);
+  padding: .6rem 1rem;
+  background: var(--ink);
+  color: white;
+  z-index: 1;
+}
+.skip:focus { transform: none; color: white; }
+
+header, nav, .brand, footer, footer a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+header, footer {
+  justify-content: space-between;
+  column-gap: 1rem;
+  padding: 1rem 0;
+}
+header { border-bottom: 1px solid var(--rule); }
+.brand {
+  gap: .25em;
+  font: bold 2rem/1 Baskerville, Georgia, serif;
+  letter-spacing: -.05em;
+  text-decoration: none;
+  min-height: 44px;
+}
+.brand img { width: .82em; height: .82em; }
+nav { gap: .15rem; margin-right: -.5rem; }
+nav a, footer a {
+  min-height: 44px;
+  font-size: .925rem;
+  color: var(--soft);
+  font-weight: 500;
+}
+nav a { text-decoration: none; padding: .6rem .5rem; }
+nav a[aria-current] {
+  color: var(--ink);
+  font-weight: 650;
+  text-decoration: underline var(--poppy) 2px;
+  text-underline-offset: .45em;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 28%;
+  gap: 6%;
+  align-items: center;
+  padding: clamp(2.4rem, 9vw, 4.75rem) 0;
+}
+h1, h2, p { margin: 0; }
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  letter-spacing: -.06em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+h1:lang(en) { font-family: Baskerville, Georgia, serif; }
+.hero p {
+  color: var(--soft);
+  font-size: clamp(1rem, 2.8vw, 1.25rem);
+  line-height: 1.6;
+  max-width: 21em;
+  margin: .8em 0;
+  text-wrap: pretty;
+}
+.hero a { font-size: .94rem; display: inline-flex; min-height: 44px; align-items: center; }
+.hero img {
+  width: 89%;
+  height: auto;
+  justify-self: center;
+  background: white;
+  border: clamp(4px, 1vw, 8px) solid white;
+  transform: rotate(5deg);
+  box-shadow: 0 2px 4px #3129111c, 0 12px 26px -7px #31291133;
+}
+h2 {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  letter-spacing: -.035em;
+  margin-bottom: 1rem;
+}
+details { border-top: 1px solid var(--rule); }
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem .15rem 1.2rem 0;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: -.02em;
+  cursor: pointer;
+  list-style: none;
+  gap: 1rem;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "";
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  color: var(--rust);
+  background:
+    linear-gradient(currentColor,currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor,currentColor) center / 2px 100% no-repeat;
+}
+details[open] summary::after { background-size: 100% 2px, 0 0; }
+details p, aside p, article p { max-width: 64ch; color: var(--soft); }
+details p { margin: 0 1rem .75rem 0; }
+details p:last-child { margin-bottom: 1.6rem; }
+article { padding: 3.5rem 0 1.75rem; }
+article h1 { margin: 0 0 2.1rem; font-size: clamp(1.9rem, 6vw, 3rem); }
+article p { margin: 0 0 1.3em; line-height: 1.85; }
+aside { margin-top: 2rem; padding: 2rem 0; border-top: 1px solid var(--rule); }
+aside a { color: var(--rust); display: inline-block; padding-top: 1rem; min-height: 44px; }
+footer { border-top: 1px solid var(--rule); margin-bottom: 2rem; }
+footer a { padding-right: .3rem; }
+
+@media (max-width: 26rem) {
+  header { justify-content: center; }
+  nav { margin-right: 0; }
+  nav a { padding-inline: .75rem; }
+  .hero { grid-template-columns: minmax(0,1fr) 32%; gap: 4%; }
+}
+@media (max-width: 20rem) {
+  .hero { display: block; }
+  .hero img { display: none; }
+}
+@media (forced-colors: active) {
+  summary::after { content: "+"; color: ButtonText; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+}
+
+article h2 { margin: 1.9em 0 .65em; }
+article a, #ads a { color: var(--rust); }
+#ads { border-top: 1px solid var(--rule); padding: 2rem 0; }
+#ads p { color: var(--soft); max-width: 64ch; margin-bottom: .9em; }
+#ads a { display: inline-flex; align-items: center; min-height: 44px; }
